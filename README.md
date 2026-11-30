@@ -13,7 +13,7 @@ Visit IA Defensa for [general information about this app](https://iadefensa.com/
 
 * Android Studio that supports the project’s Android Gradle plugin version (`com.android.application` in `build.gradle.kts`; command-line builds don’t need Android Studio)
 * JDK 21
-* Android SDK 37
+* Android SDK 37.1
 
 ### Debug Build
 

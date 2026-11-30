@@ -38,7 +38,11 @@ tasks.configureEach {
 
 android {
     namespace = "com.awagam.android"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "com.awagam.android"
