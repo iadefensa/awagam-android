@@ -6,7 +6,7 @@ Only the latest and therefore current version of AWAGAM Android is supported. It
 
 ## Reporting a Vulnerability
 
-To report a vulnerability, please use [GitHub’s private security advisories](https://github.com/iadefensa/awagam-android/security/advisories/new) or email info@iadefensa.com directly. Do not report vulnerabilities via public issues.
+To report a vulnerability, please [file a private security advisory](https://github.com/iadefensa/awagam-android/security/advisories/new) or email info@iadefensa.com. Do not report vulnerabilities via public issues.
 
 ## Disclosure
 
